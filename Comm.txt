@@ -1,0 +1,2 @@
+activar entorno V = .venv\Scripts\activate 
+Desactivar = deactivate
